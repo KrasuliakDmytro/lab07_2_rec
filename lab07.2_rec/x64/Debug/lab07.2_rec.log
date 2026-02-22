@@ -1,0 +1,3 @@
+﻿  lab07.2_rec.cpp
+D:\ФІЗ МАТ\алгоритмізація\labs7\lab07.2_rec\lab07.2_rec\lab07.2_rec.cpp(87,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  lab07.2_rec.vcxproj -> D:\ФІЗ МАТ\алгоритмізація\labs7\lab07.2_rec\x64\Debug\lab07.2_rec.exe
